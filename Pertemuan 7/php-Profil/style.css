@@ -1,0 +1,176 @@
+/* Base styles */
+body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    background: #065A82;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.navbar a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.navbar a.active {
+    background: #21B0A7;
+}
+
+/* Headings */
+h1 {
+    color: #065A82;
+    margin-top: 0;
+}
+
+h2 {
+    color: #065A82;
+    margin-top: 0;
+    border-bottom: 2px solid #21B0A7;
+    padding-bottom: 5px;
+    font-size: 1.5rem;
+}
+
+/* Header Profil */
+header {
+    background: #065A82;
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1,
+header p {
+    color: white;
+}
+
+/* Badge */
+.badge {
+    background: #21B0A7;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Section */
+section {
+    background: white;
+    padding: 20px;
+    margin: 16px 0;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+/* Skill Tags */
+.skill-tag {
+    background: #065A82;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 12px;
+    margin: 3px;
+    display: inline-block;
+    font-size: 0.9rem;
+}
+
+/* List Style for latihan */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* Table Style for daftar */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e9ecef;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #065A82;
+    color: white;
+    font-weight: bold;
+}
+
+td {
+    border-bottom: 1px solid #e9ecef;
+    color: #333;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f7fa;
+}
+
+tr:hover {
+    background-color: #e2eff5;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-cumlaude {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-reguler {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+/* Practice Card Layout */
+.practice-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    margin-top: 20px;
+}
